@@ -1,5 +1,5 @@
 ---
-title: C10
+title: Library
 ---
 
 # {{ page.dir | remove: "/" }}
