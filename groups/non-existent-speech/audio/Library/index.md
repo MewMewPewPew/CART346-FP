@@ -4,7 +4,7 @@ title: Library
 
 # {{ page.dir | remove: "/" }}
 
-[← Back](../)
+<!-- [← Back](../) -->
 
 {% assign audio_exts = ".wav,.mp3,.ogg,.flac,.aif,.aiff,.m4a" | split: "," %}
 {% for f in site.static_files %}
