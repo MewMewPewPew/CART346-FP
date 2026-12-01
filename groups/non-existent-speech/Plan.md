@@ -1,4 +1,5 @@
 ## Planning Score & Sound
+<!-- http://192.168.0.24:8080/groups/Non-existent-speech/score.json -->
 ### Assigment
 1. Your sound world <br>
 Discuss your theme: what sounds does it suggest?<br>
