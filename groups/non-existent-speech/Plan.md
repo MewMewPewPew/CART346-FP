@@ -53,10 +53,16 @@ Use each of these at least once:<br>
 ### ScorePlan (Change it ?): 
 | # | Description | Sound Info |
 |---|---|---|
-| 1. |Breif ease, fading into a familar yet uncanny voice (or voices). Soft but not melodic, decays (decievingly) | Start of TRP, whisper, Whistle, Texture Noise, Clicks|
-| 1-2 | dissolves slowly to the below| |
-| 2. |Sudden High attack + amplitude spike, diverts into a harsh yet bright sustained “voice”(?) | |
-| 2-3 |sudden pause | |
+| 0. |Breif ease, fading into a familar yet uncanny voice (or voices). Soft not melodic, decays (decievingly) | Start of TRP-all whisper, Texture Noise|
+| 0-1 | more elements added | Whistle Long, Clicks|
+| 1. |Slowly Stops, letting Trp-all alone| Trp-all|
+| 1-2 |TRP-mid joins all| TRP-mid |
+
+| 1-2 |TRP-mid joins all| TRP-mid |
+| -. |whisper turn into Whistle, Bird & far communication | Whistle Bird |
+| - | Whistle Bird into Digital Communication  | Whistle Bird + Otamatone Squeak |
+| -. | Otamatone Discussion  | Otamatone M&L|
+| - |Higher Octave | TRP-mid joins TRP-all|
 | 3. |The above’s harshness does not last very long, somewhat quickly pauses into silence = then a slow reveresed fade effect, edited from this sound to be smoother, combining the soft (non melodic-chatter) + the SOFTENED(the distinctly melodic and timed, yet harsh turned into a softer sound) | |
 | 3.-m4. |the blend changes key and timing to become absurdly unrecognizable (alien-like) vocalized chanter ++cont. >>> | |
 | | Middle - aprox 3 mins  | |
