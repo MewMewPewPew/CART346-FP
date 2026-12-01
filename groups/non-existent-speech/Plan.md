@@ -51,9 +51,9 @@ Use each of these at least once:<br>
     - Crowd Noise
 
 ### ScorePlan (Change it ?): 
-| # | Description | + |
+| # | Description | Sound Info |
 |---|---|---|
-| 1. |Breif ease, fading into a familar yet uncanny voice (or voices). Soft but not melodic, decays (decievingly) | |
+| 1. |Breif ease, fading into a familar yet uncanny voice (or voices). Soft but not melodic, decays (decievingly) | Start of TRP, whisper, Whistle, Texture Noise, Clicks|
 | 1-2 | dissolves slowly to the below| |
 | 2. |Sudden High attack + amplitude spike, diverts into a harsh yet bright sustained “voice”(?) | |
 | 2-3 |sudden pause | |
