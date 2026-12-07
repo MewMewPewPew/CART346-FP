@@ -31,6 +31,13 @@
       "RChants-S": "audio/RChants-ShortSequence.wav",
       "clicks": "audio/Clicks.wav"
     },
+    "effects": {
+      "ABCDE": [{ "type": "reverb", "decay": 3.5, "preDelay": 0.02, "mix": 0 }]
+    },
+    "effectEvents": [
+      { "at": "6:00", "groups": "ABCDE", "set": "reverb.mix", "to": 0.18, "glide": 2 },
+      { "at": "11:00", "groups": "ABCDE", "set": "reverb.mix", "to": 0, "glide": 5 }
+    ],
     
     
     "events": [
@@ -119,15 +126,28 @@
       { "at": "6:00", "groups": "C", "play": "singing-3",  "fade": 2, "level": 0.4},
       { "at": "6:10", "groups": "B", "play": "TRP-all", "loop": false },
         { "at": "6:12", "groups": "C", "stop": "singing-3",  "fade": 5, "level": 0.4},
+      { "at": "6:24", "groups": "A", "play": "Otamatone-L", "ratio": 0.78, "fade": 1, "level": 0.32, "loop": false },
+      { "at": "6:48", "groups": "B", "play": "Otamatone-M", "ratio": 0.92, "fade": 1, "level": 0.28, "loop": false },
       { "at": "7:00", "groups": "C", "play": "TomyJoSpeak","fade": 4, "level": 0.4},
+      { "at": "7:06", "groups": "E", "play": "Otamatone-Waa", "ratio": 0.72, "fade": 1, "level": 0.3, "loop": false },
+      { "at": "7:20", "groups": "C", "play": "Otamatone-S", "ratio": 1.28, "fade": 1, "level": 0.24, "loop": false },
       { "at": "7:37.5", "groups": "A", "play": "TRP-mid", "loop": false },
       { "at": "7:37.5", "groups": "E", "play": "TRP-mid","fade": 3 ,"ratio": 0.80, "level": 0.4},
+      { "at": "7:42", "groups": "A", "play": "Otamatone-M", "ratio": 1.12, "fade": 1, "level": 0.27, "loop": false },
+      { "at": "7:42", "groups": "D", "play": "Otamatone-L", "ratio": 0.68, "fade": 1, "level": 0.25, "loop": false },
         { "at": "8:03.5", "groups": "E", "stop": "TRP-mid","fade": 10 ,"ratio": 0.80, "level": 0.4},
         { "at": "8:05", "groups": "C", "stop": "TomyJoSpeak","fade": 20, "level": 0.5},
+      { "at": "8:14", "groups": "B", "play": "Otamatone-Waa", "ratio": 0.84, "fade": 1, "level": 0.28, "loop": false },
+      { "at": "8:42", "groups": "E", "play": "Otamatone-S", "ratio": 1.35, "fade": 1, "level": 0.22, "loop": false },
       { "at": "8:45", "groups": "D", "play": "TRP-BipBip",  "fade": 3, "level": 0.5, "loop": false },
+      { "at": "9:05", "groups": "C", "play": "Otamatone-L", "ratio": 0.88, "fade": 1, "level": 0.27, "loop": false },
       { "at": "9:25", "groups": "D", "play": "TRP-BipBip",  "fade": 3, "level": 0.5, "loop": false,"ratio": 0.80 },
+      { "at": "9:35", "groups": "D", "play": "Otamatone-M", "ratio": 1.16, "fade": 1, "level": 0.26, "loop": false },
+      { "at": "10:00", "groups": "A", "play": "Otamatone-Waa", "ratio": 1.07, "fade": 1, "level": 0.28, "loop": false },
+      { "at": "10:00", "groups": "C", "play": "Otamatone-S", "ratio": 0.76, "fade": 1, "level": 0.23, "loop": false },
       { "at": "10:07", "groups": "C", "play": "TRP-end","fade": 4 },
       { "at": "10:23", "groups": "D", "play": "TRP-end","fade": 4, "level": 0.5 },
+      { "at": "10:30", "groups": "B", "play": "Otamatone-S", "ratio": 1.4, "fade": 1, "level": 0.22, "loop": false },
     { "at": "10:49", "groups": "E", "spread": "0.50", "glide": 5 },
       { "at": "10:50", "groups": "E", "play": "Otamatone-yay","fade": 4, "level": 0.4 },
         { "at": "11:05", "groups": "ABCDE", "stop": "all", "fade": 10 }
